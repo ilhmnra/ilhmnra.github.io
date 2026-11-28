@@ -18,7 +18,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
 endobj
 7 0 obj
-<< /Length 5713 >>
+<< /Length 5881 >>
 stream
 0 G 0 g 0.4 w
 BT /B 17.2 Tf 211.39 780.89 Td (Aulia Ilham Nur Alfian) Tj ET
@@ -55,13 +55,14 @@ BT /R 10.9 Tf 62.4 468.39 Td (consistency and unintended solution paths.) Tj ET
 BT /B 10.9 Tf 49 446.89 Td (Software Engineer / Full Stack Developer) Tj ET
 BT /R 10.9 Tf 459.62 446.89 Td (Jan 2025\226Dec 2025) Tj ET
 BT /I 10.9 Tf 49 433.29 Td (PT Panasonic Manufacturing Indonesia \(Internship\)) Tj ET
-BT /R 10.9 Tf 52.8 417.89 Td (\225 Gathered requirements from HR and business units, mapped approval workflows, and delivered Etrained) Tj ET
-BT /R 10.9 Tf 62.4 404.39 Td (end-to-end using C#, ASP.NET MVC and SQL Server for 1,000+ employees.) Tj ET
-BT /R 10.9 Tf 52.8 389.39 Td (\225 Automated training administration, hierarchical approvals and Excel bulk import/export with data cleaning,) Tj ET
-BT /R 10.9 Tf 62.4 375.89 Td (validation and operational reporting.) Tj ET
-BT /R 10.9 Tf 52.8 360.89 Td (\225 Designed Figma prototypes and validated business requirements through functional testing and user) Tj ET
-BT /R 10.9 Tf 62.4 347.39 Td (acceptance testing \(UAT\).) Tj ET
-BT /R 10.9 Tf 52.8 332.39 Td (\225 Trained division leaders and administrators during a two-week rollout and provided post-launch support.) Tj ET
+BT /R 10.9 Tf 52.8 417.89 Td (\225 Designed and developed Etrained from scratch, an enterprise web application supporting training management) Tj ET
+BT /R 10.9 Tf 62.4 405.89 Td (for 1,000+ employees using C#, ASP.NET MVC, and SQL Server.) Tj ET
+BT /R 10.9 Tf 52.8 393.89 Td (\225 Led requirements gathering with HR and business units, translating business needs into system architecture,) Tj ET
+BT /R 10.9 Tf 62.4 381.89 Td (database design, UI/UX, and application workflows.) Tj ET
+BT /R 10.9 Tf 52.8 369.89 Td (\225 Digitalized training administration, including scheduling, employee registration, hierarchical approvals,) Tj ET
+BT /R 10.9 Tf 62.4 357.89 Td (automated notifications, Excel data processing, and reporting.) Tj ET
+BT /R 10.9 Tf 52.8 345.89 Td (\225 Conducted functional testing and user acceptance testing \(UAT\), incorporated stakeholder feedback, and) Tj ET
+BT /R 10.9 Tf 62.4 333.89 Td (delivered a two-week user training program followed by post-launch support.) Tj ET
 BT /B 11.9 Tf 49 311.89 Td (SELECTED PROJECTS) Tj ET
 49 308.89 m 546.2 308.89 l S
 BT /B 10.9 Tf 49 293.89 Td (Countlorie | Calorie Tracking App) Tj ET
@@ -126,14 +127,14 @@ xref
 0000000413 00000 n 
 0000000511 00000 n 
 0000000611 00000 n 
-0000006375 00000 n 
-0000006525 00000 n 
-0000006690 00000 n 
-0000006849 00000 n 
-0000007045 00000 n 
-0000007210 00000 n 
+0000006543 00000 n 
+0000006693 00000 n 
+0000006858 00000 n 
+0000007017 00000 n 
+0000007213 00000 n 
+0000007378 00000 n 
 trailer
 << /Size 14 /Root 1 0 R >>
 startxref
-7412
+7580
 %%EOF
